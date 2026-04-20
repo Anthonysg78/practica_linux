@@ -1,0 +1,11 @@
+    1  mkdir -p ~/Desktop/proyecto_comandos/documentos ~/Desktop/proyecto_comandos/imagenes ~/Desktop/proyecto_comandos/scripts
+    2  cd ~/Desktop/proyecto_comandos/documentos
+    3  echo -e "Línea 1: El Shell es el intermediario con el Kernel.\nLínea 2: La CLI es eficiente para automatizar.\nLínea 3: Anthony terminando la práctica en Git Bash." > notas.txt
+    4  cp notas.txt ../scripts/backup_notas.txt
+    5  mv ../scripts/backup_notas.txt ../imagenes/
+    6  cat notas.txt > resumen.txt
+    7  echo "Línea 4: Nueva línea añadida sin sobrescribir." >> resumen.txt
+    8  rm ../imagenes/backup_notas.txt
+    9  cd ..
+   10  rmdir imagenes
+   11  history > tarea-s1-Anthony_Sagbay.txt

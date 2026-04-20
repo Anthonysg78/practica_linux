@@ -1,0 +1,4 @@
+Línea 1: El Shell es el intermediario con el Kernel.
+Línea 2: La CLI es eficiente para automatizar.
+Línea 3: Anthony terminando la práctica en Git Bash.
+Línea 4: Nueva línea añadida sin sobrescribir.
